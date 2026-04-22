@@ -1,0 +1,7 @@
+streamlit
+openai-whisper
+moviepy
+opencv-python
+numpy
+librosa
+mediapipe
